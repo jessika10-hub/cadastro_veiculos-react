@@ -1,0 +1,124 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #123044;
+  background: #edf5f5;
+  line-height: 1.5;
+}
+* { box-sizing: border-box; }
+body { 
+  margin: 0; 
+}
+.limite { width: min(760px, calc(100% - 32px)); 
+  margin-inline: auto; }
+header { 
+  background: #14384c; 
+  color: white; 
+  padding: 17px 0; 
+  font-weight: 700; 
+  text-align: center; 
+  font-size: 22px;
+}
+main { 
+  padding-block: 40px; 
+}
+h1 { 
+  font-size: clamp(1.9rem, 5vw, 2.7rem); 
+  letter-spacing: -.04em; 
+  line-height: 1.12; 
+  margin: 0 0 24px; 
+  text-align: center;
+}
+.introducao { 
+  color: #45616e; 
+  margin: 10px 0 24px; 
+}
+form, .resultado { 
+  background: white; 
+  border: 1px solid #d2e4e5; 
+  border-radius: 16px; 
+  padding: clamp(16px, 4vw, 28px); 
+}
+.campos { 
+  display: grid; 
+  grid-template-columns: repeat(2, minmax(0, 1fr)); 
+  gap: 16px 20px; 
+}
+.campo label { 
+  display: block; 
+  font-weight: 650; 
+  margin-bottom: 5px; 
+}
+input { 
+  font: inherit; 
+  color: inherit; 
+  width: 100%; 
+  border: 1px solid #92a9b0; 
+  border-radius: 8px; 
+  padding: 9px 11px; 
+}
+input::placeholder { 
+  color: #5e737d; 
+}
+:focus-visible { 
+  outline: 3px solid #168386; 
+  outline-offset: 2px; 
+}
+input[aria-invalid="true"] 
+{ border-color: #a32136; }
+.erro { 
+  color: #a32136; 
+  display: block; 
+  margin-top: 4px; 
+}
+.acoes {
+   display: flex; 
+   flex-wrap: wrap; 
+   gap: 12px; 
+   align-items: center; 
+   justify-content: space-between; 
+   margin-top: 22px; 
+   padding-top: 18px; 
+   border-top: 1px solid #d2e4e5; 
+  }
+.acoes span { 
+  font-size: .9rem; 
+  color: #45616e; 
+}
+button { 
+  font: inherit; 
+  font-weight: 700; 
+  border: 0; 
+  border-radius: 8px; 
+  background: #08736c; 
+  color: white; 
+  padding: 10px 25px; 
+  cursor: pointer; 
+}
+button:disabled { 
+  background: #e0e9ea; 
+  color: #4c6169; 
+  cursor: default; 
+}
+.resultado { 
+  margin-top: 18px; 
+}
+.resultado h2 { 
+  margin: 0; 
+  font-size: 1.16rem; 
+}
+.resultado p { 
+  color: #45616e; 
+  margin: 8px 0 0; 
+}
+pre { 
+  background: #14384c; 
+  color: #dcf8f6; 
+  padding: 16px; 
+  border-radius: 8px; 
+  overflow: auto; 
+  margin-bottom: 0; 
+}
+@media (max-width: 480px) {
+  .campos { grid-template-columns: 1fr; }
+  .acoes button { width: 100%; }
+}
